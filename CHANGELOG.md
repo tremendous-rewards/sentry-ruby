@@ -1,3 +1,9 @@
+## Unreleased
+
+### Internal
+
+- Update Vite to 7.3.8 in the Svelte E2E test app for [CVE-2026-140097](https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7)
+
 ## 5.27.0
 
 ### Feature
